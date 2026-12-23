@@ -1,0 +1,2 @@
+date,task,run_name,hyperparameters,val_accuracy,test_accuracy,time_sec
+2026-12-23 23:44:35,B1.5,NumPy_MLP_H100,"H=100, drop=0.05, reg=5e-5, Adam lr=2e-3, ep=90",0.766288,0.755265,211.49

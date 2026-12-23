@@ -1,0 +1,7 @@
+data/
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+AML_Week02_Practice.ipynb
+Advanced Machine Learning Take-home assignment 1.pdf
